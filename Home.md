@@ -7,7 +7,7 @@ Welcome to the Knowledge Repository! Use the links below to navigate.
 - [Database Issues](https://github.com/dguptalearning/Knowledge_Repository/wiki/Database-Issues)
   - [Connection Problem](https://github.com/dguptalearning/Knowledge_Repository/wiki/Database-Issues-Connection-Problem)
   - [Query Optimization](https://github.com/dguptalearning/Knowledge_Repository/wiki/Query-Optimization)
-- [Kafka Issues](Kafka Issues)
+- [Kafka Issues](https://github.com/dguptalearning/Knowledge_Repository/wiki/Kafka-Issues)
 - [CI/CD Problems](CI/CD Problems)
 
 ## External Resources
